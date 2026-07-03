@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-07-03T00:00:00Z",
+  "token": {"mint": "SyntheticMint111111111111111111111111111111", "symbol": "CASE", "marketCapUsd": 100000000, "liquidityUsd": 1000000, "mintAuthorityActive": false, "freezeAuthorityActive": false, "liquidityRemovable": false},
+  "developer": {"address": "DeveloperWallet", "currentSharePct": 0, "creatorRewardsSol": 100, "fundingSources": ["DevFunder"]},
+  "holders": [
+    {"address": "PublicRecipient", "sharePct": 58, "type": "wallet", "fundingSources": [{"address": "FunderA", "type": "wallet"}], "directTransfers": [], "bundleIds": [], "relatedTokens": []},
+    {"address": "WalletA", "sharePct": 3, "type": "wallet", "fundingSources": [{"address": "FunderCluster", "type": "wallet"}], "directTransfers": [{"address": "WalletB", "signature": "TransferSignature"}], "bundleIds": ["Bundle1"], "relatedTokens": [{"mint": "AllyMint", "symbol": "ALLY", "valueUsd": 5000}, {"mint": "CommonMint", "symbol": "COMMON", "valueUsd": 2000}]},
+    {"address": "WalletB", "sharePct": 2, "type": "wallet", "fundingSources": [{"address": "FunderCluster", "type": "wallet"}], "directTransfers": [], "bundleIds": ["Bundle1"], "relatedTokens": [{"mint": "AllyMint", "symbol": "ALLY", "valueUsd": 3000}, {"mint": "CommonMint", "symbol": "COMMON", "valueUsd": 1000}]},
+    {"address": "WalletC", "sharePct": 2, "type": "wallet", "fundingSources": [{"address": "FunderCluster", "type": "cex"}], "directTransfers": [], "bundleIds": ["Bundle1"], "relatedTokens": [{"mint": "AllyMint", "symbol": "ALLY", "valueUsd": 500}]},
+    {"address": "MainPool", "sharePct": 1.5, "type": "pool", "fundingSources": [], "directTransfers": [], "bundleIds": [], "relatedTokens": []}
+  ],
+  "media": [
+    {"id": "post-1", "url": "https://x.com/example/status/1", "author": "example", "createdAt": "2026-07-01T00:00:00Z", "containsExactMint": true, "isDeleted": false},
+    {"id": "post-2", "url": "https://x.com/example2/status/2", "author": "example2", "createdAt": "2026-07-01T00:10:00Z", "containsExactMint": true, "isDeleted": true, "suspectedCoordinated": true}
+  ],
+  "transactions": [
+    {"signature": "SignatureA", "timestamp": "2026-07-01T00:00:01Z", "wallet": "WalletA", "type": "buy", "amountUsd": 1000, "bundleId": "Bundle1"},
+    {"signature": "SignatureB", "timestamp": "2026-07-01T00:00:02Z", "wallet": "WalletB", "type": "buy", "amountUsd": 1200, "bundleId": "Bundle1"},
+    {"signature": "SignatureC", "timestamp": "2026-07-01T00:00:03Z", "wallet": "WalletC", "type": "buy", "amountUsd": 900, "bundleId": "Bundle1"}
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solana Token Intelligence"
+  short_description: "分析 Solana 币种、关联钱包、媒体与交易异动"
+  default_prompt: "Use $analyze-solana-token-intel to investigate this Solana token with evidence-backed wallet, related-token, media, and transaction analysis."
